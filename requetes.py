@@ -1,0 +1,16 @@
+EXEMPLES = {
+    "Filtre sélectif sur deux colonnes": "SELECT id, montant FROM commandes WHERE statut = 'annulee' AND date_commande >= '2025-06-01'",
+    "Jointure sur une clé étrangère": "SELECT c.id, c.date_commande, c.montant FROM commandes c JOIN clients cl ON cl.id = c.client_id WHERE cl.email = 'client4242@exemple.fr'",
+    "Détail d'une commande": "SELECT p.nom, l.quantite FROM lignes_commande l JOIN produits p ON p.id = l.produit_id WHERE l.commande_id = 777",
+    "Fonction sur une colonne texte": "SELECT * FROM clients WHERE lower(email) = 'client123@exemple.fr'",
+    "Fonction sur une date": "SELECT count(*), sum(montant) FROM commandes WHERE date_trunc('day', date_commande) = '2024-03-15'",
+    "Année extraite d'une date": "SELECT count(*) FROM commandes WHERE EXTRACT(YEAR FROM date_commande) = 2023 AND statut = 'annulee'",
+    "Recherche par préfixe": "SELECT id, nom, prenom FROM clients WHERE nom LIKE 'Mar%'",
+    "Recherche par sous-chaîne": "SELECT id, email FROM clients WHERE email LIKE '%4242%'",
+    "Tri avec limite": "SELECT id, client_id, montant FROM commandes ORDER BY montant DESC LIMIT 10",
+    "Tri volumineux": "SELECT id, client_id, montant FROM commandes ORDER BY client_id, montant",
+    "Colonnes corrélées": "SELECT id, nom FROM clients WHERE ville = 'Lyon' AND pays = 'France'",
+    "Sous-requête NOT IN": "SELECT id, nom FROM produits WHERE id NOT IN (SELECT produit_id FROM lignes_commande)",
+    "Agrégat par pays": "SELECT cl.ville, sum(c.montant) FROM clients cl JOIN commandes c ON c.client_id = cl.id WHERE cl.pays = 'Algérie' GROUP BY cl.ville",
+    "Requête déjà optimale": "SELECT nom, email FROM clients WHERE id = 42",
+}

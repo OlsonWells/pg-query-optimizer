@@ -1,0 +1,19 @@
+requete,regle,gain,verdict,retenue
+1,Index manquant sur un filtre,15.39943741209564,validée,True
+2,Index manquant sur un filtre,1.069552028600834,sans effet,True
+2,Clé de jointure non indexée,18.712092494313875,validée,True
+3,Index manquant sur un filtre,2644.6739130434785,validée,True
+4,Fonction appliquée à une colonne,587.8181818181819,validée,True
+5,Fonction appliquée à une colonne,140.0539811066127,validée,True
+6,Index manquant sur un filtre,3.163058230465973,validée,True
+6,Fonction appliquée à une colonne,1.525243081525804,validée,True
+7,Recherche de motif LIKE,3.5644796380090495,validée,True
+8,Recherche de motif LIKE,100.69696969696969,validée,True
+9,Tri évitable par un index,3181.209677419355,validée,True
+10,Tri sur disque,0.8082782820239662,sans effet,False
+11,Index manquant sur un filtre,35.42487046632124,validée,True
+11,Estimation de cardinalité erronée,1.05119926199262,estimation corrigée,True
+12,Sous-requête NOT IN,56.21272372963928,validée,True
+12,Clé de jointure non indexée,26.196490845684394,validée,True
+13,Index manquant sur un filtre,1.0492899917883394,sans effet,False
+13,Clé de jointure non indexée,1.0551438008539435,sans effet,False

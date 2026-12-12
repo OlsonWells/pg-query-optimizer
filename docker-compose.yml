@@ -1,0 +1,12 @@
+services:
+  base:
+    image: postgres:16-alpine
+    container_name: projet_bdd
+    environment:
+      POSTGRES_USER: projet
+      POSTGRES_PASSWORD: projet
+      POSTGRES_DB: boutique
+    ports:
+      - "5433:5432"
+    volumes:
+      - ./boutique.sql:/docker-entrypoint-initdb.d/boutique.sql
